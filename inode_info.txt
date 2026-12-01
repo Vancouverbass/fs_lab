@@ -1,0 +1,8 @@
+  File: final.txt
+  Size: 6         	Blocks: 8          IO Block: 4096   regular file
+Device: fc02h/64514d	Inode: 313452      Links: 1
+Access: (0664/-rw-rw-r--)  Uid: ( 1000/ gldonna)   Gid: ( 1002/ gldonna)
+Access: 2026-12-01 03:47:27.212873155 +0300
+Modify: 2026-12-01 03:47:27.212873155 +0300
+Change: 2026-12-01 03:47:40.009007429 +0300
+ Birth: 2026-12-01 03:47:27.212873155 +0300
