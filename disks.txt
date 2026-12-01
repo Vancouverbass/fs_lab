@@ -1,0 +1,22 @@
+]633;E;echo "=== BLOCK DEVICES ===";57c7c3be-21b1-45ea-92da-47ffa234f1c7]633;C=== BLOCK DEVICES ===
+NAME   FSTYPE   FSVER LABEL UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
+loop0  squashfs 4.0                                                    0   100% /snap/core20/2318
+loop1  squashfs 4.0                                                    0   100% /snap/lxd/29351
+loop2  squashfs 4.0                                                    0   100% /snap/snapd/21759
+loop3  squashfs 4.0                                                    0   100% /snap/core22/3129
+loop4  squashfs 4.0                                                    0   100% /snap/lxd/41283
+loop5  squashfs 4.0                                                    0   100% /snap/snapd/28332
+vda                                                                             
+├─vda1                                                                          
+└─vda2 ext4     1.0         56549de5-437c-4915-837a-d6786ba80399    1.5G    81% /
+=== FILESYSTEM USAGE ===
+Filesystem     Type   Size  Used Avail Use% Mounted on
+tmpfs          tmpfs   96M  1.3M   95M   2% /run
+/dev/vda2      ext4    11G  8.7G  1.6G  86% /
+tmpfs          tmpfs  479M     0  479M   0% /dev/shm
+tmpfs          tmpfs  5.0M     0  5.0M   0% /run/lock
+tmpfs          tmpfs  479M     0  479M   0% /run/qemu
+tmpfs          tmpfs   96M  4.0K   96M   1% /run/user/1000
+=== ROOT MOUNT ===
+TARGET SOURCE    FSTYPE OPTIONS
+/      /dev/vda2 ext4   rw,relatime
